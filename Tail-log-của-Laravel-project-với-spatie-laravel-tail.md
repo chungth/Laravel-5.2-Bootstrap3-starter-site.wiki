@@ -70,4 +70,8 @@ return [
 ];
 
 ```
-
+Sau khi thiết lập xong thông tin trên, bạn có thể tail log ở môi trường đã config. Ví dụ với môi trường production trong file config ở trên 
+```
+php artisan tail production
+```
+Sẽ tiện lợi cho bạn khi cần view log của hệ thống đang chạy khi có sự cố xảy ra mà không mất quá nhiều thao tác. 
