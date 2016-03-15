@@ -25,7 +25,7 @@ php artisan clear-complied
 trước khi chạy lệnh `php artisan ide-helper:generate` 
 
 Sau khi chạy lệnh  generate ide-helper xong bạn sẽ thấy file `_ide_helper.php` được sinh ra, và ide của bạn có thể autocomplete được như hình dưới: 
-![autocomplete](https://3.bp.blogspot.com/-8jgBxFlQ9XM/Vtjp9HKrw0I/AAAAAAAAD-o/tgFpTFEDFd0/s1600/%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%2583%25E3%2583%2588%2B2016-03-04%2B10.45.00.png)
+![autocomplete](https://1.bp.blogspot.com/-RvfE6CFDPFY/VueVvdEqXKI/AAAAAAAAD_U/gsYJldEZyK4FWKJDOQF2epdp0Ch4Jl_4A/s640/test.gif)
 
 ## Tự động Autocomplete
 ```
